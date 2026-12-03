@@ -45,6 +45,8 @@ RGC-01 is an Apollo-inspired experimental computing and communications platform 
 
 [Project register](../PROJECT_REGISTER.md) · [Project naming and lifecycle](../PROJECT_STANDARDS.md) · [Versioning and Git conventions](../VERSIONING.md)
 
+[Documentation standards](../DOCUMENTATION_STANDARDS.md) · [Reusable project templates](../templates/)
+
 ## Open-source approach
 
 We prefer open-source tools and openly documented designs wherever practical. Each project will state its applicable license and reuse terms. Organization branding and third-party materials may have separate terms.
