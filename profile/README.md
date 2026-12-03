@@ -41,6 +41,10 @@ RGC-01 is an Apollo-inspired experimental computing and communications platform 
 
 [Visit the RGC-01 repository and project register](https://github.com/TheRabbitHoleProtocol/RGC-01)
 
+## Project standards
+
+[Project register](../PROJECT_REGISTER.md) · [Project naming and lifecycle](../PROJECT_STANDARDS.md) · [Versioning and Git conventions](../VERSIONING.md)
+
 ## Open-source approach
 
 We prefer open-source tools and openly documented designs wherever practical. Each project will state its applicable license and reuse terms. Organization branding and third-party materials may have separate terms.
