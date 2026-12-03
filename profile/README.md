@@ -4,6 +4,12 @@
 
 **Explore. Experiment. Build. Document. Share.**
 
+> **EXPERIMENTAL RESEARCH — PROVIDED AS IS**
+>
+> All RabbitHole Protocol projects are developed for research, education and experimental purposes only as their intended purpose. They are not validated or certified for production use. Applicable licenses govern reuse rights.
+>
+> [Research and experimental use notice](../DISCLAIMER.md) · [Responsible research policy](../RESEARCH_POLICY.md)
+
 ## Our mission
 
 The RabbitHole Protocol is an independent, open-source research and engineering initiative driven by curiosity, creativity, experimentation and the belief that technology should empower people rather than restrict them.
@@ -38,6 +44,10 @@ RGC-01 is an Apollo-inspired experimental computing and communications platform 
 ## Open-source approach
 
 We prefer open-source tools and openly documented designs wherever practical. Each project will state its applicable license and reuse terms. Organization branding and third-party materials may have separate terms.
+
+Our default licenses are Apache-2.0 for software and firmware, CERN-OHL-P-2.0 for hardware designs, and CC-BY-4.0 for documentation. Individual repositories identify the applicable terms.
+
+[Licensing standards](../LICENSING.md) · [Branding policy](../BRANDING_POLICY.md)
 
 Founded December 3, 2026.
 
