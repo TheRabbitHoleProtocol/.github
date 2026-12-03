@@ -47,6 +47,12 @@ RGC-01 is an Apollo-inspired experimental computing and communications platform 
 
 [Documentation standards](../DOCUMENTATION_STANDARDS.md) · [Reusable project templates](../templates/)
 
+[Workshop inventory policy](../INVENTORY_POLICY.md)
+
+## Research library
+
+[Explore our technical references and communities](../RESOURCE_LIBRARY.md) — cyberdecks, mesh communications, BadgeLife, electronics, Linux, fabrication, responsible security research and local communities.
+
 ## Open-source approach
 
 We prefer open-source tools and openly documented designs wherever practical. Each project will state its applicable license and reuse terms. Organization branding and third-party materials may have separate terms.
