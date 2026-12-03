@@ -8,7 +8,7 @@ We document projects from parts research through setup, testing, and lessons lea
 
 ### RGC-01
 
-A cyberdeck project in early planning. Parts, processes, and documentation are being developed in the open while hardware choices are evaluated.
+RGC-01 is an Apollo-inspired experimental computing and communications platform. Its first focus is a nonfunctional, modular desktop mockup; hardware choices remain open while parts research, design, and tests are documented.
 
 ## How we work
 
