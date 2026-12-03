@@ -10,6 +10,7 @@ Established December 3, 2026. This register reserves identifiers and preserves i
 | RHP-SEC-01 | Raspberry Pi dropbox restoration | 00 | Backlog — recover and inspect existing hardware for authorized lab research |
 | RHP-EMB-01 | BatBox | 00 | Backlog — repurposed Batman lunchbox, removable electronics chassis; function undecided |
 | RHP-COM-01 | Experimental mesh communications | 00 | Backlog — scope and hardware undecided |
+| RHP-LAB-01 | RabbitHole home laboratory | 00 | Concept — [mini rack and hurricane resilience](concepts/RHP-LAB-01.md) |
 
 ## RHP-BDG-01 — The White Rabbit
 
