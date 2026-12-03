@@ -6,6 +6,7 @@ Established December 3, 2026. This register reserves identifiers and preserves i
 |---|---|---|---|
 | RGC-01 | Apollo-inspired experimental cyberdeck | 00/01 (concept and feasibility; exact phase to verify) | Existing project; nonfunctional modular desktop mockup is initial focus. [Repository](https://github.com/TheRabbitHoleProtocol/RGC-01) |
 | RHP-BDG-01 | The White Rabbit | 00 | Backlog — electronic conference badge |
+| RHP-BDG-02 | Grounds for Concern | 00 | Concept — [Critical Caffeine Monitoring System](concepts/RHP-BDG-02.md) |
 | RHP-SEC-01 | Raspberry Pi dropbox restoration | 00 | Backlog — recover and inspect existing hardware for authorized lab research |
 | RHP-EMB-01 | BatBox | 00 | Backlog — repurposed Batman lunchbox, removable electronics chassis; function undecided |
 | RHP-COM-01 | Experimental mesh communications | 00 | Backlog — scope and hardware undecided |
