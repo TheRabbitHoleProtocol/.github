@@ -1,21 +1,46 @@
-# The Rabbit Hole Protocol
+# The RabbitHole Protocol
 
-Open-source experiments in cyberdecks, Meshtastic, Linux, and resilient community-built technology.
+> **Curiosity is not a malfunction.**
 
-We document projects from parts research through setup, testing, and lessons learned so others can understand, repair, and extend the work.
+**Explore. Experiment. Build. Document. Share.**
+
+## Our mission
+
+The RabbitHole Protocol is an independent, open-source research and engineering initiative driven by curiosity, creativity, experimentation and the belief that technology should empower people rather than restrict them.
+
+We explore computing, electronics, cybersecurity, decentralized communications, fabrication and resilient systems. We seek to understand how technology works, how it can be improved and how existing technology can be given new purpose.
+
+We believe knowledge should be shared, technology should be repairable, and innovation should not require permission.
+
+We build to learn. We experiment to discover. We document to share.
+
+## Our guiding principles
+
+- **Curiosity without boundaries** — Follow interesting questions and explore responsibly.
+- **Open source first** — Share knowledge, designs and discoveries whenever practical.
+- **Right to repair** — Favor technology that can be understood, maintained, modified and repaired.
+- **Purpose before disposal** — Reuse, repurpose and reclaim technology.
+- **Responsible exploration** — Respect privacy, consent, safety and the rights of others. Conduct security experiments on systems we own or have explicit authorization to test.
+- **Resilience through design** — Favor modular, decentralized and adaptable systems.
+- **Documentation is engineering** — Record parts, build steps, configurations, tests, decisions, limitations and failures.
+- **Community over competition** — Encourage collaboration, mentorship and the free exchange of knowledge.
+- **Freedom to fail** — Treat unsuccessful experiments as opportunities to learn.
+- **Never stop playing** — Preserve the joy of making things simply because we can.
 
 ## Current project
 
 ### RGC-01
 
-RGC-01 is an Apollo-inspired experimental computing and communications platform. Its first focus is a nonfunctional, modular desktop mockup; hardware choices remain open while parts research, design, and tests are documented.
+RGC-01 is an Apollo-inspired experimental computing and communications platform exploring cyberdecks, Linux, Meshtastic and modular hardware. Its first focus is a nonfunctional, modular desktop mockup; hardware choices remain open while parts research, design and tests are documented.
 
 [Visit the RGC-01 repository and project register](https://github.com/TheRabbitHoleProtocol/RGC-01)
 
-## How we work
+## Open-source approach
 
-- Prefer open-source tools and openly documented designs wherever practical.
-- Record build steps, configurations, tests, and known limitations.
-- Choose and state a license for each project so reuse terms are clear.
+We prefer open-source tools and openly documented designs wherever practical. Each project will state its applicable license and reuse terms. Organization branding and third-party materials may have separate terms.
 
-More as we build.
+Founded December 3, 2026.
+
+---
+
+**Follow the White Rabbit.**
